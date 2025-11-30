@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-bar"></div>
+
+    <header>
+        <h1>Aditi Simkhada</h1>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-button" aria-expanded="false">☰</button>
+
+        <nav class="navbar">
+            <video src="girl.mp4" class="background-video" autoplay muted loop></video>
+
+            <ul class="nav-links">
+                <li><a href="#About">About</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ABOUT -->
+        <section id="About">
+            <img src="aditi.jpg" alt="Aditi Simkhada" class="profile-photo">
+            <h2>About Me</h2>
+            <p>
+                Hi!! My name is Aditi Simkhada. I love writing, photography, and painting. 
+                My hobbies include sightseeing and travelling with my friends. 
+                I am currently pursuing my Bachelor's in Cybersecurity at Herald College.
+            </p>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="Projects">
+            <h2>Projects</h2>
+            <img src="https://i.pinimg.com/736x/34/a6/8c/34a68c327ad94c267e3328324d140132.jpg" 
+                 alt="project" id="weatherapp">
+        </section>
+
+        <!-- CONTACT -->
+        <section id="Contact">
+            <h2>Contact</h2>
+
+            <form id="contact-form-id">
+                <label>Name:</label>
+                <input type="text" id="name" placeholder="Enter your Name">
+
+                <label>Email:</label>
+                <input type="text" id="email" placeholder="yourname123@gmail.com">
+
+                <label>Description:</label>
+                <input type="text" id="description" placeholder="Write here">
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <div id="form-message"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 All rights belong to Aditi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
